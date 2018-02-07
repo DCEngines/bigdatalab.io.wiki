@@ -1,0 +1,9 @@
+# Where to Start Learning Big Data
+
+There are ample of learning material available on the Internet for Hadoop/Big Data. Below are some good sites to start with:
+
+* For HDFS refer this https://www.edureka.co/blog/apache-hadoop-hdfs-architecture/
+* For Pig refer this https://www.edureka.co/blog/pig-tutorial/
+* For Hive refer this https://www.edureka.co/blog/hive-tutorial/
+* For MapReduce refer this https://data-flair.training/blogs/hadoop-mapreduce-tutorial/
+* For Spark refer this https://data-flair.training/blogs/what-is-spark/
