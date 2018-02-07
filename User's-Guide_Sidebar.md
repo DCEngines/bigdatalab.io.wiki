@@ -1,5 +1,6 @@
 * [BigDataLab Wiki](https://github.com/DCEngines/BigDataLab.io/wiki)
 * [Howto Access BigDataLab via VPN](https://github.com/DCEngines/BigDataLab.io/wiki/How-to-Access-BigDataLab-via-VPN)
+* [Whereto Start Learning Big Data](https://github.com/DCEngines/bigdatalab.io/wiki/Whereto-Start-Learning-Big-Data)
 * **User's Guide**  
   * [Apache Hadoop Package](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package)
     * [Overview](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Overview)
