@@ -7,3 +7,5 @@ There are ample of learning material available on the Internet for Hadoop/Big Da
 * Hive      - https://www.edureka.co/blog/hive-tutorial/
 * MapReduce - https://data-flair.training/blogs/hadoop-mapreduce-tutorial/
 * Spark     - https://data-flair.training/blogs/what-is-spark/
+* Kafka     - https://kafka.apache.org/
+* Cassandra - https://medium.com/@Guru99/cassandra-database-tutorial-for-beginners-learn-in-3-days-34fac52970c5
