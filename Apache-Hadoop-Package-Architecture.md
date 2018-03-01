@@ -1,9 +1,7 @@
 # Architecture
 Below is a pictorial representation of the Hadoop setup user gets access to. It's a 2 node cluster.
 Node1 or the "services host" has specific Hadoop libraries and packages deployed, each inside
-a separate docker container (section 4 discusses these packages in detail). The packages
-include Hive, Zeppelin, Kafka, Streamsets, Spark, Mysql, and Cassandra. Zeppelin comes
-pre-configured to use Hive, Spark, and Cassandra via notebook interface. Node 2 or the
+a separate docker container. The packages include Hive, Zeppelin, Kafka, Streamsets, Spark, Mysql, and Cassandra. Zeppelin comes pre-configured to use Hive, Spark, and Cassandra via notebook interface. Node 2 or the
 "Hadoop host" has YARN as well as single node HDFS deployment.
 
 ![BigDataLab Apache Hadoop Blueprint](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_Hadoop_Blueprint.png)
