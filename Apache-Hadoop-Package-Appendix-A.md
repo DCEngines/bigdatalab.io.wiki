@@ -8,7 +8,7 @@ name “hl-spark-master” with container IP “10.0.7.2” and is running Apach
 
 |Service Name | Container Name | IP​ ​Address | Version |
 | --- | --- | --- | --- |
-| Spark-master | hl-spark-master | 10.0.7.2 | Spark 2.1 |
+| Spark-master | hl-spark-master | 10.0.7.11 | Spark 2.1 |
 | Spark-slave1 | hl-spark-slave1 | 10.0.7.3 | Spark 2.1 |
 | Spark-slave2 | hl-spark-slave2 | 10.0.7.4 | Spark 2.1 |
 | Hive | hl-hive | 10.0.7.9 | Hive 2.3.0 |
