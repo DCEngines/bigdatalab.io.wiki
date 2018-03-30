@@ -29,7 +29,7 @@ streaming, SQL, machine learning and graph processing. The Spark cluster consist
 nodes comprising of master and 2 workers. Every Spark worker container is allocated 8GB of
 RAM and 2 vCPUs.
 
-* **IP**: `​10.0.7.2,​ ​10.0.7.3,​ ​10.0.7.4`
+* **IP**: `​10.0.7.11,​ ​10.0.7.3,​ ​10.0.7.4`
 * **Spark​ ​UI**​: `http://<services_host_ip>:8888`
 * **SSH​ ​to​ ​spark​ ​master​ ​node​**: 
 ```sh 
