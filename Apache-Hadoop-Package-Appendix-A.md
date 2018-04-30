@@ -43,7 +43,7 @@ master web UI which is running on container’s 8080 port.
 | Zeppelin SSH | 7788 | 22 |
 | Cassandra SSH | 7789 | 22 |
 
-## HDFS and YARN Service Ports
+## A.3 HDFS and YARN Service Ports
 This table consists of main ports(not all) that can be used for accessing Hadoop service or view
 hadoop cluster on UI.
 
@@ -57,7 +57,7 @@ hadoop cluster on UI.
 | Node Manager WebUI | 8042 | Web UI for Node Manager |
 | Job History Service | 19888 | Web UI for Job History Service |
 
-## App Template Ports Details:
+## A.4 App Template Ports Details:
 The list of ports of App Templates:
 ### Apache Kafka
 | Service Name | Port |
