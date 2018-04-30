@@ -18,7 +18,7 @@ name “bigdatalaboverlay-spark-master” with container IP “10.0.7.11” and 
 | Pig | bigdatalaboverlay-pig | 10.0.7.12 | Pig 0.17 |
 | Zeppelin | bigdatalaboverlay-zeppelin | 10.0.7.6 | Zeppelin 0.7 |
 
-## A.2 Container port map
+## A.2 Pre-Deployed Container port map
 The table below lists down the service name and its port mapping. The “Host Port” column has
 the port on which container’s port has been mapped. For example, Spark master web UI, it is
 running by default on container’s 8080 port and it has been mapped to Host’s 8888 port. Hence
@@ -34,7 +34,6 @@ master web UI which is running on container’s 8080 port.
 | Spark Slave 1 SSH | 7771 | 22 |
 | Spark Slave 2 SSH | 7772 | 22 |
 | Pig SSH | 7790 | 22 |
-| Streamsets SSH | 7779 | 22 |
 | Kafka SSH | 7777 | 22 |
 | Kafka zookeeper | 2181 | 2181 |
 | Kafka broker | 9092 | 9092 |
