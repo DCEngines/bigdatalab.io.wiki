@@ -1,6 +1,6 @@
 # Apache Hadoop Package Services
 The cluster comes pre-configured with 7 Hadoop services. The services are all deployed on
-Node1 or the "Services host". This section talks about each individual Hadoop service, how to
+Node1 or the **Services host**. This section talks about each individual Hadoop service, how to
 access the service and corresponding container.
 
 ## Zeppelin (v0.7.3)
@@ -40,8 +40,7 @@ sh> ssh root@<services_host_ip> -p 7770
   * Password: root@123
 
 Since Zeppelin comes pre-configured to use the spark, one can instantly create spark notebooks
-and run spark code. Spark jobs can also be submitted over Linux shell. Refer to port map table
-in Appendix A for ssh port map for spark master and slaves.
+and run spark code. Spark jobs can also be submitted over Linux shell.
 
 ## Apache Kafka (v0.10)
 Apache Kafka is an open-source stream processing platform. It provides a unified,
@@ -88,27 +87,26 @@ sh> ssh root@<services_host_ip> -p 7778
   * userName: root
   * Password: root@123
 
-## Apache Streamsets (v2.6.0)
-The streamsets data collector is an enterprise-grade, open source, continuous big data ingestion
-infrastructure. It has an advanced and easy to use User Interface that lets data scientists,
-developers, and data infrastructure teams easily create data pipelines. Out of the box,
-StreamSets Data Collector reads from and writes to a large number of end-points, including S3,
-JDBC, Hadoop, Kafka, Cassandra and many others. You can use Python, Javascript, and Java
-Expression Language in addition to a large number of pre-built stages to transform and process
-the data on the fly.
+## Apache Pig (v0.17)
+Apache Pig is a high-level platform for creating programs that run on Apache Hadoop. The language for this platform is called Pig Latin. Pig can execute its Hadoop jobs in MapReduce. Pig Latin abstracts the programming from the Java MapReduce idiom into a notation which makes MapReduce programming high level, similar to that of SQL for relational database management systems.
 
-By default, Streamsets container is not in RUNNING state. One can manually start it using
-container start CLI.
-
-* **IP**:​ ​`10.0.7.10`
+* **IP**:​ ​`10.0.7.12`
 * **How to​ ​SSH**​: 
 ```sh 
-sh> ssh root@<services_host_ip> -p 7779
+sh> ssh root@<services_host_ip> -p 7790
 ```
 * **Credentials​**:
   * userName: root
   * Password: root@123
-* **How​ ​to​ ​start​ ​Streamsets​ ​container**:
-```sh
-sh> python manage_cluster.py --add <services_host_ip> streamsets
+
+## Mysql (v5.7)
+ MySQL is an open source relational database management system (RDBMS) based on Structured Query Language (SQL).
+
+* **IP**:​ ​`10.0.7.8`
+* **How to​ ​SSH**​: 
+```sh 
+sh> ssh root@<services_host_ip> -p 7791
 ```
+* **Credentials​**:
+  * userName: root
+  * Password: root@123
