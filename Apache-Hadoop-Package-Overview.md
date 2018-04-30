@@ -13,7 +13,7 @@ Port mapping is a technique to bind individual container ports to a port on the 
 ![BigDataLab Apache Hadoop Port Mapping](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_Hadoop_Portmapping.png)
 
 Please refer to the table in Appendix A to know the port mapping rules for the current setup.
-If a user intends to ssh into a container, he needs to ssh to the mapped port on the local host. For e.g, Spark master’s container ip is 10.0.7.12 and container’s default ssh port 22 is mapped to host’s 7770 port (Refer to the table). Hence ssh to spark mater by running following CLI.
+If a user intends to ssh into a container, he needs to ssh to the mapped port on the local host. For e.g, Spark master’s container ip is 10.0.7.11 and container’s default ssh port 22 is mapped to host’s 7770 port (Refer to the table). Hence ssh to spark mater by running following CLI.
 
 ```sh
 sh> ssh root@<services_host_ip> -p 7770
