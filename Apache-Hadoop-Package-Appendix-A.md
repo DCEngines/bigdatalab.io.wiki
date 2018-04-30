@@ -69,6 +69,7 @@ The list of ports of App Templates:
 
 ## Cassandra
 | Service Name | Port |
+| --- | --- |
 | Internode Communication (not used if TLS enabled) | 7000 (Initially inactive) |
 | TLS Internode Communication (used if TLS enabled) | 7001 (Initially inactive) |
 | JMX | 7199 (Initially inactive) |
@@ -78,17 +79,20 @@ The list of ports of App Templates:
 
 ## Mysql 
 | Service Name | Port |
+| --- | --- |
 | MySQL server |3306 |
 | X Plugin port | 33060 (Initially inactive) |
 | Container SSH | 22 |
 
 ## Apache Zeppelin
 | Service Name | Port |
+| --- | --- |
 | Web UI | 8080 |
 | Container SSH | 22 |
 
 ## Apache Spark
 | Service Name | Port |
+| --- | --- |
 | Spark Web UI | 8080 |
 | Spark Master | 7077 |
 | Spark Application Monitor | 4040 |
@@ -96,17 +100,20 @@ The list of ports of App Templates:
 
 ## Apache Hive
 | Service Name | Port |
+| --- | --- |
 | Hive Web UI | 10002 |
 | Hive Server | 10000 |
 | Container SSH | 22 |
 
 ## Streamsets
 | Service Name | Port |
+| --- | --- |
 | Streamsets Web UI | 18630 |
 | Container SSH | 22 |
  
 ## Apache Hadoop
 | Service Name | Port |
+| --- | --- |
 | HDFS NameNode HTTP UI | 50070 |
 | HDFS NameNode | 9000 |
 | HDFS DataNode HTTP UI | 50075 |
@@ -127,12 +134,13 @@ The list of ports of App Templates:
 
 ## One-Click Machine Learning
 | Service Name | Port |
+| --- | --- |
 | TensorBoard Web UI | 6006 |
 | Shiny Server UI | 3838 |
 | Jupyter Notebook UI | 8888 |
 | Container SSH | 22 |
 
 ## Ubuntu
-
 | Service Name | Port |
+| --- | --- |
 | Container SSH | 22 |
