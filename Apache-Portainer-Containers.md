@@ -3,12 +3,11 @@
 This section provides the list of containers in tabular form showing container’s information such as:
 * Name,
 * State, which can use for filtering,
-* Quick actions for checking container’s log, inspect container, console access of container, and resource usage statistics about the container.
-* Image name,
-* Container’s IP Address,
-* Published Ports.
+* Console access of container
+* SSH Details,
+* Ownership.
 
-==== Image Here ====
+![BigDataLab Apache CM-ui Container List](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Containers.png)
 
 Apart from above description, it also provides some action buttons:
 
@@ -20,9 +19,6 @@ Apart from above description, it also provides some action buttons:
 * **Resume:** Resume all processes within one or more containers.
 * **Remove:** Remove one or more containers.
 * **Add container:** Create a new container. 
-
-  ==== Image Here ====
-
   Following are the configuration options on Add Container page:
   * **Name:** Name of the container.
   * **Image configuration:**
