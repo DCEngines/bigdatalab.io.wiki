@@ -33,6 +33,6 @@ Following are sections of Container details:
   * **Restart policies:** restart policies used for the container
  
 * **Connected networks:**
-    This section of Container details the list out the networks to which container is connected. One can leave specific network using Leave network button.
+    This section of Container details the list out the networks to which container is connected. One can leave specific network using **Leave network** button.
 
 **Join a network** section allows one to connect the container to different networks. 
