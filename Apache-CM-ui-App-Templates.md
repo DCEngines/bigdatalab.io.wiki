@@ -1,7 +1,7 @@
-# Apache Portainer App Templates
+# Apache CM-ui App Templates
 The App Templates sections show a list pre-configured packages that can be deployed as ready to run containers with a single click. You can leave all the settings to default. When the container is launched you’ll see it running in the ‘Containers’ tab in the Portainer UI
 
-===== Image Here =====	
+![BigDataLab Apache CM-ui App Templates](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_App_Templates.png)
 
 ## Zeppelin (v0.7.3)
 Apache Zeppelin is a web-based notebook which allows a user to handle data ingestion, data exploration, visualization, sharing and collaboration features to Hadoop and Spark from a single user interface.The user can create notebooks and use various interpreters for python, spark etc. to execute tasks to drive interactive data analytics.
