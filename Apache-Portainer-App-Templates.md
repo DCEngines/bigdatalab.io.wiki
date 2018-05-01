@@ -1,5 +1,5 @@
 # Apache Portainer App Templates
-The App Templates sections shows a list pre-configured packages that can be deployed as ready to run containers with a single click. You can leave all the settings to default. When the container is launched you’ll see it running in the ‘Containers’ tab in the Portainer UI
+The App Templates sections show a list pre-configured packages that can be deployed as ready to run containers with a single click. You can leave all the settings to default. When the container is launched you’ll see it running in the ‘Containers’ tab in the Portainer UI
 
 ===== Image Here =====	
 
@@ -167,7 +167,7 @@ MySQL is a relational database management system (RDBMS) based on Structured Que
 
 * Configuration: 
   * Name: Name of the container.
-  * MYSQL_ROOT_PASSWORD: Password of Mysql root user.
+  * MYSQL_ROOT_PASSWORD: Password of the Mysql root user.
   * Port mapping:  Map host port to exposed container ports. if not specified, will automatically assign a port.
 
 * How to SSH: 
@@ -191,19 +191,20 @@ Apache Hadoop is deployed in pseudo-distributed mode i.e, it deploys as single c
 * Hadoop Resources:
   * ResourceManager(scheduler) : - 
     
-    Max Core Allocation :  2 vCPU cores
+    Max Core Allocation: 2 vCPU Cores
     
-    Max Mem Allocation : 8192 mb
+    Max Mem Allocation: 8192 MB
     
   * NodeManager : -
     
-    Max Core Allocation :  2 vCPU cores
+    Max Core Allocation: 2 vCPU Cores
     
-    Max Mem Allocation : 4096 mb
+    Max Mem Allocation: 4096 MB
 
  
 ## One-Click Machine Learning
-The One-Click Machine Learning app template supports all the popular machine learning frameworks allowing you to define models and then train them. Build on Ubuntu:16.04, this app template comes pre-configured with:
+The One-Click Machine Learning app template supports all the popular machine learning frameworks allowing you to define models and then train them. 
+* Build on Ubuntu:16.04, this app template comes pre-configured with:
   * Python Virtualenv
   * R Programming Language
   * NumPy
@@ -221,7 +222,7 @@ The One-Click Machine Learning app template supports all the popular machine lea
   * R Shiny
   * Jupyter Notebook
   * Theano
- * H5py
+  * H5py
 
 * Configuration: 
   * Name: Name of the container.
@@ -240,7 +241,7 @@ The One-Click Machine Learning app template supports all the popular machine lea
 
 
 ## Ubuntu 16.04 & 14.04
-Ubuntu is an open source operating system for computers. It is a Linux distribution based on the Debian architecture. BigDatalab provides bare metal lightweight ubuntu with SSH configured .
+Ubuntu is an open source operating system for computers. It is a Linux distribution based on the Debian architecture. BigDatalab provides bare metal lightweight ubuntu with SSH configured.
 
 * Configuration: 
   * Name: Name of the container.
