@@ -4,15 +4,13 @@ This section provides a list of networks in tabular form showing network’s inf
 * Scope,
 * Driver,
 * IPAM Driver,
-* IPAM Subnet
-
+* IPAM Subnet,
+* Ownership
 ![BigDataLab Apache CM-ui Networks](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Networks.png)
 
 Apart from above description, it also provides some action buttons:
 *  **Remove:** Remove one or more networks.
 * **Add network:**  Create a new network.
-
-==== Image Here ====
 
   Following are the configuration options on Add network page:
   * **Name:** Name of the network.
