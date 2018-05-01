@@ -1,6 +1,6 @@
-# Apache Portainer Network Details
+# Apache CM-ui Network Details
 
-=== Image Here ====
+![BigDataLab Apache CM-ui Network Details](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Network_Details.png)
 
 One can check details of a network on clicking the network on the Networks list. Following are information provided:
 * **Network details:**
@@ -10,8 +10,6 @@ One can check details of a network on clicking the network on the Networks list.
   * **Scope:** Scope of the network(swarm | global | local).
   * **Subnet:** subnet of the network.
   * **Gateway:** Gateway of the master subnet of the network.
-
-* **Delete this network:** One can click this button to delete the network.
 
 * **Network options:** This shows all network options used to create the network.
 
