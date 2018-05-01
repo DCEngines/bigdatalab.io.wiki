@@ -1,4 +1,7 @@
-# Apache Portainer Container details
+# Apache CM-ui Container details
+
+![BigDataLab Apache CM-ui Container Dertails](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Container_Details.png)
+
 One can click to any container on Containers List, get details of a container and can perform additional operations. 
 
 Following are sections of Container details:
@@ -10,8 +13,6 @@ Following are sections of Container details:
   * **Pause:** Pause all processes within one or more containers.
   * **Resume:** Resume all processes within one or more containers.
   * **Remove:** Remove one or more containers.
-  * **Recreate:** This will remove the existing container and another one will be created using the same configuration. Note that any non-persisted data will be lost.
-  * **Duplicate/Edit:**  This allows to edit the container configuration and run the container again or use the same configuration to create a separate container.
 * **Container status:**
   * **ID:** Container id.
   * **Name:** Name of the container.
