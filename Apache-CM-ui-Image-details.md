@@ -1,9 +1,9 @@
-# Apache Portainer Image details
+# Apache CM-ui Image details
 
-==== Image Here =====
+![BigDataLab Apache CM-ui Image Details](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Image_Details.png)
 
 One can see the image details of an image by clicking the image listed on Images list. Following are sections in the Image details:
-* **Image Tags:** One can click the on the upload icon to push the image or on the download icon to pull an image or on the trash icon to delete a tag.
+* **Image Tags:** One can click on the download icon to pull an image or on the trash icon to delete a tag.
 
 * **Tag the image:** One can tag the image. if tag not specified, the latest will be used as a tag. 
 
