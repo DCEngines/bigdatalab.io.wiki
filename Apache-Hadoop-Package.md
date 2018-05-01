@@ -14,7 +14,7 @@
     * [Image details](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Image-details)
     * [Networks](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Networks)
     * [Network details](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Network-Details)
-    * [Swarm]https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Swarm)
+    * [Swarm](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Swarm)
     * [Node details](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Node-details)
   * **SETTINGS**
     * [Endpoints](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Endpoints)
