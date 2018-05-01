@@ -9,7 +9,7 @@ Apache Zeppelin is a web-based notebook which allows a user to handle data inges
 * **Configuration:** 
   * Name: Name of the container.
   * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
-    Note: To access a service running on a specific container 
+  * Network: Name of the network.
 
 * **Zeppelin UI:** 
   ```url
@@ -34,7 +34,8 @@ Apache Spark is a fast and general engine for big data processing, with built-in
 
 * **Spark Slave Configuration:** 
   * Name: Name of the container.
-  * Port mapping:  Map host port to exposed container ports. if not specified, will automatically assign a port.
+  * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network.
  
 * **Spark Master Configuration:**
 
@@ -65,7 +66,8 @@ One can access Kafka-server’s bash by ssh-ing into the container.
 
 * Configuration: 
   * Name: Name of the container.
-  * Port mapping: Map host port to exposed container ports. if not specified, will automatically assign a port.
+  * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network.
 
 * Howto SSH:
   ```sh
@@ -84,7 +86,8 @@ One can access Cassandra’s bash by ssh-ing into the container.
 
 * Configuration: 
   * Name: Name of the container.
-  * Port mapping: Map host port to exposed container ports. if not specified, will automatically assign a port.
+  * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network.
 
 * Howto SSH: 
   ```sh
@@ -104,7 +107,8 @@ One can access Hive’s bash by ssh-ing into the container.
 * Configuration: 
   * Name: Name of the container.
   * IP address of Hadoop Namenode: IP address of Hadoop Namenode host or container. 
-  * Port mapping: Map host port to exposed container ports. if not specified, will automatically assign a port.
+  * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network.
 
 * Hive Web UI:  
   ```sh
@@ -131,7 +135,8 @@ One can access Pig’s bash by ssh-ing into the container.
 * Configuration: 
   * Name: Name of the container.
   * IP address of Hadoop Namenode: IP address of Hadoop Namenode host or container. 
-  * Port mapping: Map host port to exposed container ports. if not specified, will automatically assign a port.
+  * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network.
 
 * Howto SSH: 
   ```sh
@@ -149,7 +154,8 @@ The StreamSets data collector is an enterprise-grade, open source, continuous bi
 
 * Configuration: 
   * Name: Name of the container.
-  * Port mapping: Map host port to exposed container ports. if not specified, will automatically assign a port.
+  * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network.
 
 * How to SSH: 
   ```sh
@@ -168,7 +174,8 @@ MySQL is a relational database management system (RDBMS) based on Structured Que
 * Configuration: 
   * Name: Name of the container.
   * MYSQL_ROOT_PASSWORD: Password of the Mysql root user.
-  * Port mapping:  Map host port to exposed container ports. if not specified, will automatically assign a port.
+  * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network.
 
 * How to SSH: 
   ```sh
@@ -186,7 +193,8 @@ Apache Hadoop is deployed in pseudo-distributed mode i.e, it deploys as single c
  
 * Configuration: 
   * Name: Name of the container.
- * Port mapping: Map host port to exposed container ports. if not specified, will automatically assign a port.
+   * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network.
 
 * Hadoop Resources:
   * ResourceManager(scheduler) : - 
@@ -226,7 +234,8 @@ The One-Click Machine Learning app template supports all the popular machine lea
 
 * Configuration: 
   * Name: Name of the container.
-  * Port mapping: Map host port to exposed container ports. if not specified, will automatically assign a port.
+  * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network.
 
 * How to SSH: 
   ```sh
@@ -245,7 +254,8 @@ Ubuntu is an open source operating system for computers. It is a Linux distribut
 
 * Configuration: 
   * Name: Name of the container.
-  * Port mapping: Map host port to exposed container ports. if not specified, will automatically assign a port.
+  * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
+  * Network: Name of the network. 
 
 * How to SSH: 
   ```sh
