@@ -1,4 +1,4 @@
-# Apache Pre-Deployed Services
+# Pre-Deployed Services
 The cluster comes pre-configured with 7 Hadoop services. The services are all deployed on
 Node1 or the **Services host**. This section talks about each individual Hadoop service, how to
 access the service and corresponding container.
