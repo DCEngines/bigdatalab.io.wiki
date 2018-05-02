@@ -237,6 +237,15 @@ The One-Click Machine Learning app template supports all the popular machine lea
   * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
   * Network: Name of the network.
 
+* How to open Jupyter notebook:
+  * Go inside the container & run the below command: 
+   ```sh 
+   jupyter notebook list 
+   ```
+  * Copy the token given as output & open browser and type,   
+   ```sh
+   http://<host address>:<mapped port for 8888>/token=<token taken from above step>
+   ````
 * How to SSH: 
   ```sh
   sh> ssh root@<host_ip> -p <mapped_port>
