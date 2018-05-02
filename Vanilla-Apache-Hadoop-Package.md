@@ -1,4 +1,4 @@
-# Apache Hadoop Package
+# Vanilla Apache Hadoop Package
 ## Table Of Contents
 * [Overview](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Overview)
 * [Architecture](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Architecture)
