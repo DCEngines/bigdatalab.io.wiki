@@ -1,4 +1,4 @@
-# Apache CM-ui Networks
+# CM-ui Networks
 This section provides a list of networks in tabular form showing network’s information such as:
 * Name,
 * Scope,
