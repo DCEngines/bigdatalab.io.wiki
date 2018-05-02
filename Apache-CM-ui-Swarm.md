@@ -1,4 +1,4 @@
-# Apache CM-ui Swarm
+# CM-ui Swarm
 This section lay down the list of Nodes in the Swarm cluster. This cluster overview will only be visible at the endpoint which is a Swarm manager. 
 
 ![BigDataLab Apache CM-ui Swarm](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Swarm.png)
