@@ -1,4 +1,4 @@
-# Apache CM-ui Endpoints
+# CM-ui Endpoints
 This section provides the list of EndPoints in tabular form with columns:
 * Name,
 * URL,
