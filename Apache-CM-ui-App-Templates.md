@@ -1,4 +1,4 @@
-# Apache CM-ui App Templates
+# CM-ui App Templates
 The App Templates sections show a list pre-configured packages that can be deployed as ready to run containers with a single click. You can leave all the settings to default. When the container is launched you’ll see it running in the ‘Containers’ tab in the CM-ui UI
 
 ![BigDataLab Apache CM-ui App Templates](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_App_Templates.png)
