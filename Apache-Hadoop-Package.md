@@ -5,7 +5,8 @@
 * [Pre-Deployed Services](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Pre-Deployed-Services)
 * [CM-ui](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Hadoop-CM-ui)
   * [Active Endpoint](https://github.com/DCEngines/bigdatalab.io/wiki/CM-ui-Active-EndPoint)
-  * **End Point Actions**
+  
+  **End Point Actions**
   * [Dashboard](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Dashboard)
   * [App Templates](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-App-Templates)
   * [Containers](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Containers)
@@ -15,8 +16,9 @@
   * [Networks](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Networks)
   * [Network details](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Network-Details)
   * [Swarm](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Swarm)
-   * [Node details](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Node-details)
-  * **SETTINGS**
+  * [Node details](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Node-details)
+  
+  **SETTINGS**
   * [Endpoints](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Endpoints)
   * [User Management](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-User-Management)
 * [Sample Applications](https://github.com/DCEngines/BigDataLab.io/wiki/Sample-Applications)
