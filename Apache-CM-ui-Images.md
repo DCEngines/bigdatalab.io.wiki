@@ -1,4 +1,4 @@
-# Apache CM-ui Images
+# CM-ui Images
 This section provides the list of images in tabular form showing image’s information such as:
 * Id,
 * Tags,
