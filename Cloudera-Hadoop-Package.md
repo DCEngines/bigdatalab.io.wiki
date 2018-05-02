@@ -5,5 +5,5 @@
 * [Add-ons](https://github.com/DCEngines/BigDataLab.io/wiki/Add-ons)
 * [Sample Applications](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Sample-Apps)
 * [Videos](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Videos)
-* [Howto run Addon Services](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Appendix-A)
+* [Containers & Ports Details](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Appendix-A)
 * [Cloudera Services List](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Appendix-B)
