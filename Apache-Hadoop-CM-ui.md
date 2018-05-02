@@ -1,4 +1,4 @@
-# Apache Hadoop Container Management User Interface(CM-ui)
+# Container Management User Interface(CM-ui)
 This gives the overview of features provided in CM-ui:
 * [Active Endpoint](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Portainer-Active-EndPoint)
 * **End Point Actions**
