@@ -1,49 +1,59 @@
 # Appendix A
 
-## A.1 Help Commands
+## A.1 Container/Service details
 
-1. Get list of running containers - 
-```sh
-sh> docker ps
-```
+The table lists the information of the various services running in containers in the cluster. By referring to the following table one can find out the service name, docker container name and container’s ip address. For example, **HBase Master** service is running in container **sn1** with IP address **10.0.7.147**. 
 
-2. Get network name of the Cloudera Cluster -
-```sh
-sh> docker inspect <cloudera-container-name>
-```
-Inside “NetworkSettings.Networks” you will find network name to which the container is attached.
+| Service Name | Container Name | IP Address |
+| --- | --- | --- |
+| CM Service Alert Publisher | cm | 10.0.7.146 |
+| CM Service Event Server | cm | 10.0.7.146 |
+| CM Service Host Monitor | cm | 10.0.7.146 |
+| CM Service Monitor | cm | 10.0.7.146 |
+| HBase Thrift Server | sn1 | 10.0.7.147 |
+| HBase Master | sn1 | 10.0.7.147 |
+| HBase RegionServer | sn1 | 10.0.7.147 |
+| HDFS DataNode | sn1 | 10.0.7.147 |
+| HDFS NameNode | sn1 | 10.0.7.147 |
+| Hive Metastore Server | sn1 | 10.0.7.147 |
+| HIveserver2 | sn1 | 10.0.7.147 |
+| Hive WebHCat Server | sn1 | 10.0.7.147 |
+| Hue Server | sn1 | 10.0.7.147 |
+| Oozie Server | sn1 | 10.0.7.147 |
+| Spark(Standalone) Master | sn1 | 10.0.7.147 |
+| Spark(Standalone) Worker | sn1 | 10.0.7.147 |
+| YARN (MR2 included) JobHistory Server | sn1 | 10.0.7.147 |
+| YARN(MR2 included) NodeManager | sn1 | 10.0.7.147 |
+| YARN(MR2 included) ResourceManager | sn1 | 10.0.7.147 |
+| ZooKeeper Server | sn1 | 10.0.7.147 |
+| HBase RegionServer | sn2 | 10.0.7.148 |
+| HDFS DataNode | sn2 | 10.0.7.148 |
+| HDFS SecondaryNameNode | sn2 | 10.0.7.148 |
+| YARN(MR2 included) NodeManager | sn2 |10.0.7.148 |
+| Zookeeper Server | sn2 | 10.0.7.148 |
+| HBase RegionServer | sn3 | 10.0.7.149 |
+| HDFS DataNode | sn3 | 10.0.7.149 |
+| Spark(Standalone) Worker | sn3 | 10.0.7.149 |
+| YARN(MR2 included) NodeManager | sn3 | 10.0.7.149 |
+| ZooKeeper Server | sn3 | 10.0.7.149 |
 
-3. Find IP of your container by inspecting the container - 
-```sh
-sh> docker inspect <container-name>
-```
-You will find container’s IP under network section named “IPAddress”. This is required to get subnet/IP range of the Cloudera network.
+## A.2 Container port map
+The table lists down the service name and its port mapping. The “Host Port” column has the port on which container’s port has been mapped.
 
-## A.2 Adding Cassandra to your Cloudera cluster
-```sh
-sh> docker run -dit --name hl-cassandra -p 7789:22 -p 7000:7000 -p 7001:7001 -p 7199:7199 -p 9042:9042 -p 9160:9160 --hostname hl-cassandra --network <cloudera-docker-network-name> bigdatalabs/cassandra:3.0
-```
-
-## A.3 Adding Zeppelin to your Cloudera cluster
-```sh
-sh> docker run -dit --name hl-zeppelin -p 8080:8080 -p 7788:22  --hostname hl-zeppelin --network <cloudera-docker-network-name> bigdatalabs/zeppelin_cloudera
-```
-
-## A.4 Adding Apache Kafka to your Cloudera cluster
-```sh
-sh> docker run -dit --name hl-kafka-server --network <cloudera-docker-network-name> -p 7777:22 -p 9092:9092 -p 2181:2181 --hostname hl-kafka-server -e ADVT_LISTENER=<cloudera-host-ip> bigdatalabs/kafka_cloudera
-```
-
-## A.5 Adding Spark 2.1 to your Cloudera cluster
-```sh
-sh> docker run -dit --ip <slave1-ip> --name hl-spark-slave1 --network <cloudera-docker-network-name> -p 7771:22 --hostname hl-spark-slave1 bigdatalabs/spark_slave_cloudera
-
-sh> docker run -dit --ip <slave2-ip> --name hl-spark-slave2 --network <cloudera-docker-network-name> -p 7772:22 --hostname hl-spark-slave2 bigdatalabs/spark_slave_cloudera
-
-sh> docker run -dit --name hl-spark-master --network <cloudera-docker-network-name> -p 8888:8080 -p 7770:22 --ip <master-ip> -e MASTER=<master-ip> -e SLAVES=<slave1-ip>,<slave2-ip> --hostname hl-spark-master bigdatalabs/spark_master_cloudera
-```
-Here one has to specify “master-ip”, “slave1-ip” & “slave2-ip” by him/her self by checking Cloudera docker network IP range(which IP is not used ). This is required as spark master has to know the slave ip address.
-
-#### Note: Keep IPs on the same subnet as in `<cloudera-docker-network-name>`.
-
-#### Note: Adding service like Zeppelin, Kafka, Cassandra, and Spark doesn’t mean that it gets integrated to Cloudera manager. These services start as a separate container on your host.
+| Service Name | Host Port | Container Port |
+| --- | --- | --- |
+| SSH | 15000 | 22(cm) | 
+| CM Web UI | 32797 | 7180 |
+|   | 32798 | 8888 |
+|  | 32799 | 8889 |
+| SSH | 15001 | 22(sn1) |
+| | 33007 | 8088 |
+| | 33004 | 8888
+| HiveServer2 Web UI | 33003 | 10002 |
+| Oozie Web Console | 33005 | 11000 |
+| Spark Master Web UI | 33006 | 18080 |
+|  | 33008 | 19888 |
+|  | 33002 | 50070 |
+| HBase Master Web UI | 33001 | 60010 |
+| SSH | 15002 | 22(sn2) |
+| SSH | 15003 |  22(sn3) |
