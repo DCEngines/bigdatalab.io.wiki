@@ -44,16 +44,14 @@ The table lists down the service name and its port mapping. The “Host Port” 
 | --- | --- | --- |
 | SSH | 15000 | 22(cm) | 
 | CM Web UI | 32797 | 7180 |
-|   | 32798 | 8888 |
-|  | 32799 | 8889 |
 | SSH | 15001 | 22(sn1) |
-| | 33007 | 8088 |
-| | 33004 | 8888
+| ResourceManager Application Web UI| 33007 | 8088 |
+| Oozie Web console | 33004 | 8888
 | HiveServer2 Web UI | 33003 | 10002 |
 | Oozie Web Console | 33005 | 11000 |
 | Spark Master Web UI | 33006 | 18080 |
-|  | 33008 | 19888 |
-|  | 33002 | 50070 |
+| Yarn Jobhistory Web UI | 33008 | 19888 |
+|  HDFS Web UI | 33002 | 50070 |
 | HBase Master Web UI | 33001 | 60010 |
 | SSH | 15002 | 22(sn2) |
 | SSH | 15003 |  22(sn3) |
