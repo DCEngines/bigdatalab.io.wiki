@@ -2,12 +2,12 @@
 * [Howto Access BigDataLab via VPN](https://github.com/DCEngines/BigDataLab.io/wiki/How-to-Access-BigDataLab-via-VPN)
 * [Whereto Start Learning Big Data](https://github.com/DCEngines/bigdatalab.io/wiki/Whereto-Start-Learning-Big-Data)
 * **User's Guide**  
-  * [Vanilla Apache Hadoop Package](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package)
+  * [Apache Hadoop Package](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package)
     * [Overview](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Overview)
     * [Architecture](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Architecture)
     * [Pre-Deployed Services](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Pre-Deployed-Services)
     * [CM-ui](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Hadoop-CM-ui)
-      * [Active Endpoint](https://github.com/DCEngines/bigdatalab.io/wiki/vanilla-Apache-CM-ui-Active-EndPoint)
+      * [Active Endpoint](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Active-EndPoint)
 
       **End Point Actions**
       * [Dashboard](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-CM-ui-Dashboard)
