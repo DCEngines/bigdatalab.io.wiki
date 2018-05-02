@@ -1,4 +1,4 @@
-# Apache CM-ui Container details
+# CM-ui Container details
 
 ![BigDataLab Apache CM-ui Container Dertails](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Container_Details.png)
 
