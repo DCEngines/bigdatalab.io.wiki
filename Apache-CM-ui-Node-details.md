@@ -1,4 +1,4 @@
-# Apache CM-ui Node details
+# CM-ui Node details
 
 ![BigDataLab Apache CM-ui Node Details](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Node_Details.png)
 
