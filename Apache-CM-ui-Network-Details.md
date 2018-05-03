@@ -1,6 +1,6 @@
 # CM-ui Network Details
 
-![BigDataLab Apache CM-ui Network Details](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Network_Details.png)
+![BigDataLab Apache CM-ui Network Details](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_Network_Details.png)
 
 One can check details of a network on clicking the network on the Networks list. Following are information provided:
 * **Network details:**
