@@ -1,6 +1,6 @@
 # CM-ui Node details
 
-![Cloudera CM-ui Node Details](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Cloudera_Node_Details.png)
+![BigDataLab Apache CM-ui Node Details](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_Node_Details.png)
 
 
 One can click on a node shown in the list of nodes in the Swarm cluster. Following are information provided:
