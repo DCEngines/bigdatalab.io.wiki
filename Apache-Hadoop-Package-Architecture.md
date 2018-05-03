@@ -3,7 +3,7 @@ Below is a pictorial representation of the setup. It's a 2 node cluster. Node1 o
 
 ![BigDataLab Apache Hadoop Blueprint](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Hadoop_Blueprint.png)
 
-Over the cluster, we have an overlay network called **bigdatalaboverlay**, allowing a user to run app template(s) containers in this network on different hosts and these containers can access each other.   
+Over the cluster, we have an overlay network called **bigdatalaboverlay**, allowing a user to run app template(s) containers in this network on different hosts and these containers can communicate with each other.   
 For details on docker overlay network, one can refer to the public documentation at https://docs.docker.com/engine/swarm/networking/
 
 ## Pre-deployed Big Data Packages
