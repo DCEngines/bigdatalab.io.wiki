@@ -1,6 +1,6 @@
 # CM-ui Container details
 
-![BigDataLab Apache CM-ui Container Dertails](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Container_Details.png)
+![BigDataLab Apache CM-ui Container Dertails](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_Container_Details.png)
 
 One can click to any container on Containers List, get details of a container and can perform additional operations. 
 
