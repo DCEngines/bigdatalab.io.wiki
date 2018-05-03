@@ -5,7 +5,7 @@ This section provides the list of images in tabular form showing image’s infor
 * Size,
 * Created.
 
-![BigDataLab Apache CM-ui Images](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Images.png)
+![BigDataLab Apache CM-ui Images](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_Images.png)
 
 Apart from above description, it also provides some action buttons:
 * **Pull image:** pull an image from a registry.
