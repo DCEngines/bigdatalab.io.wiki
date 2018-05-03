@@ -17,4 +17,4 @@ The user will get following Big Data Services after installation:
 * Spark
 * Zookeeper
 
-Apart from above, User can add more secondary container to its Cloudera cluster by starting the "Cloudera 5.14 Host" app template and add it to the cluster using CM UI.
+Apart from above, User can add more secondary container to its Cloudera cluster by starting the "Cloudera 5.14 Host" app template(take 3 min. to start) and add it to the cluster using CM UI.
