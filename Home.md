@@ -8,7 +8,7 @@ BigDataLab software consist of three major components:
 Each Big Data package is in containerized form. For those who are new to containers, it's an operating-system-level virtualization method. Containers have self-contained execution environments—with their own, isolated CPU, memory, block I/O, and network resources—that share the kernel of the host operating system. Since the kernel of the host operating system is shared, containers are lightweight compared to VMs. For more details about docker containers, please visit https://docs.docker.com/
 
 * #### Container Management UI(CM-ui) ####
-CM-ui is an easy to use docker container management web UI. The web UI allows user to deploy, manage and administer  Docker containers, container images, and overlay networks.
+CM-ui is an easy to use docker container management web UI. The web UI allows user to deploy, manage and administer  containers, images, and networks.
 
 * #### App Templates ####
 With App templates big Data applications and infrastructure can deployed through a self-service, on-demand model. With container management UI, Open source distributions for Hadoop, Spark, and other frameworks are provided as pre-configured Docker images in the App Template Store and available via one-click deployment.
