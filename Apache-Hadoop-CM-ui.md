@@ -16,3 +16,10 @@ This gives the overview of features provided in CM-ui:
   * [Endpoints](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Portainer-Endpoints)
   * [User Management](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Portainer-User-Management)
   * [Help](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Portainer-Help) 
+
+**NOTE:** CM-ui Credentials are
+          
+          User : admin
+
+          Password : admin@123
+          
