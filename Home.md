@@ -5,7 +5,7 @@ Setting up Hadoop cluster can be a daunting task. Managing the Hadoop cluster, n
 BigDataLab software consist of three major components:
 
 * #### Docker ####
-Each Big Data package is in containerized form. For those who are new to containers, it's an operating-system-level virtualization method. Containers have self-contained execution environments—with their own, isolated CPU, memory, block I/O, and network resources—that share the kernel of the host operating system. Since the kernel of the host operating system is shared, containers are lightweight compared to VMs. Advantage one gets because of this is each service as an isolated Linux system on the docker host. For more details about docker containers, please visit https://docs.docker.com/
+Each Big Data package is in containerized form. For those who are new to containers, it's an operating-system-level virtualization method. Containers have self-contained execution environments—with their own, isolated CPU, memory, block I/O, and network resources—that share the kernel of the host operating system. Since the kernel of the host operating system is shared, containers are lightweight compared to VMs. For more details about docker containers, please visit https://docs.docker.com/
 
 * #### Container Management UI(CM-ui) ####
 CM-ui is an easy to use docker container management web UI. The web UI allows user to deploy, manage and administer  Docker containers, container images, and overlay networks.
