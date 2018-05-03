@@ -1,6 +1,6 @@
 # Welcome to the BigDataLab
 
-Setting up Hadoop cluster can be a daunting task. Managing the Hadoop cluster, networks and storage infrastructure can get cumbersome. BigDataLab provides a container based Hadoop big data as a service. We provide single click install ability of popular Big Data Hadoop stacks such as Cloudera CDH, Hortonworks HDP and plain vanilla apache in a Dockerized environment, It comes with an easy to use Docker Management UI. A user can deploy, manage and administer containers without indulging with complex Docker CLIs. BigDataLab provides a Run-It-Yourself environment and comes with standard and pre-configured Hadoop libraries and packages. A user gets ready to run dev/test environment for doing ad-hoc big data analysis. A user can develop POC(Proof Of Concept) or simply start learning and experimenting with Hadoop.
+Setting up Hadoop cluster can be a daunting task. Managing the Hadoop cluster, networks and storage infrastructure would be cumbersome. BigDataLab provides a container based Hadoop big data as a service. We provide single click install ability of popular Big Data Hadoop stacks such as Cloudera CDH, Hortonworks HDP and plain vanilla apache in a Dockerized environment, It comes with an easy to use Docker Management UI. A user can deploy, manage and administer containers without indulging with complex Docker CLIs. BigDataLab provides a Run-It-Yourself environment and comes with standard and pre-configured Hadoop libraries and packages. A user gets ready to run dev/test environment for doing ad-hoc big data analysis. A user can develop POC(Proof Of Concept) or simply start learning and experimenting with Hadoop.
 
 BigDataLab software consist of three major components:
 
@@ -11,7 +11,8 @@ Each Big Data package is in containerized form. For those who are new to contain
 CM-ui is an easy to use Docker container management web UI. The web UI allows user to deploy, manage and administer  containers, images, and networks.
 
 * #### App Templates ####
-With App templates big data applications and infrastructure can deployed through a self-service, on-demand model. With the CM-ui, Open source distributions for Hadoop, Spark, and other frameworks are provided as pre-configured Docker images in the App Template Store and available via one-click deployment.
+App templates contains pre created docker images for apache hadoop,spark,mysql,cassandra and so on, to see list of app templates , please visit to CM-ui "App Templates" section.
+App templates are used to deploy required package in a docker container.It's a self service,one click deployment and on demand model.
 
 
 ## Packages
