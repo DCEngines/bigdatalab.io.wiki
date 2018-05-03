@@ -7,7 +7,7 @@ This section provides the list of containers in tabular form showing containerâ€
 * SSH Details,
 * Ownership.
 
-![BigDataLab Apache CM-ui Container List](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Containers.png)
+![BigDataLab Apache CM-ui Container List](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_Containers.png)
 
 Apart from above description, it also provides some action buttons:
 
