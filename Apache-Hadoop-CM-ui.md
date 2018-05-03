@@ -14,6 +14,5 @@ This gives the overview of features provided in CM-ui:
   * [Node details](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Portainer-Node-details)
 * **SETTINGS**
   * [Endpoints](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Portainer-Endpoints)
-  * [Endpoint details](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Portainer-Endpoint-details)
   * [User Management](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Portainer-User-Management)
   * [Help](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Portainer-Help) 
