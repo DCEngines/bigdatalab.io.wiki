@@ -17,3 +17,10 @@ This provides the overview of features in CM-ui:
 * **SETTINGS**
   * [Endpoints](https://github.com/DCEngines/bigdatalab.io/wiki/Cloudera-CM-ui-Endpoints)
   * [User Management](https://github.com/DCEngines/bigdatalab.io/wiki/Cloudera-CM-ui-User-Management)
+
+**NOTE:** CM-ui Credentials are
+          
+          User : admin
+
+          Password : admin@123
+          
