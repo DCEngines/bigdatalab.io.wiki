@@ -1,6 +1,6 @@
 # CM-ui User Management
 
-![BigDataLab Apache CM-ui User Management](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_User_management.png)
+![BigDataLab Apache CM-ui User Management](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_User-management.png)
 
 This page provides user management options. Following are sections:
 * **Add a new user:**
