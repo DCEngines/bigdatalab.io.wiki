@@ -7,6 +7,6 @@ This section provides a list of networks in tabular form showing network’s inf
 * IPAM Subnet,
 * Ownership
 
-![BigDataLab Apache CM-ui Networks](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Networks.png)
+![BigDataLab Apache CM-ui Networks](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_Networks.png)
 
 Apart from above description, it also provides **Add network** button to create a new network.
