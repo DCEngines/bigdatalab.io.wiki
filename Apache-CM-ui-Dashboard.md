@@ -7,4 +7,4 @@ The Dashboard provides information about the active EndPoints and Docker running
 * Docker version installed on active Endpoint, and
 * CPU and Memory on active Endpoint
 
-![BigDataLab CM-ui Dashboard](https://github.com/DCEngines/BigDataLab/blob/update_wiki_image/bigDataLab_wiki_resource/images/BigDataLab_Apache_Portainer_Dashboard.png)
+![BigDataLab CM-ui Dashboard](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Apache_Dashboard.png)
