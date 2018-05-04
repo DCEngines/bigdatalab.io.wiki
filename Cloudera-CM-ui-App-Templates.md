@@ -6,6 +6,7 @@ This section provides Cloudera 5.14.x Installation option , Cloudera 5.14 Host t
 
 ### Install Cloudera CDH 5.14
 Initially, a user will use the **Install Cloudera CDH 5.14** option and install 4 node Cloudera cluster with one CM container and 3 secondary containers. It will take approx. 20min. During installation, It instantiates all containers, installs all Cloudera daemons and starts them, downloads all parcels like Spark, Hue, HDFS, etc and create the cluster. After installation, User can access CM UI.
+It has a four step installation which includes container creation,installing cloudera,downloading parcels and creating the BigDataLab cluster.
 
 The user will get following Big Data Services after installation:
 * HDFS
