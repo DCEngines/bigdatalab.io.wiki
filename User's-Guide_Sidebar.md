@@ -5,7 +5,7 @@
 * [Where to Start Learning Big Data](https://github.com/DCEngines/bigdatalab.io/wiki/Whereto-Start-Learning-Big-Data)
 
 * **User's Guide**  
-  * [Apache Hadoop Package](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package)
+  * [**Apache Hadoop Package**](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package)
     * [Overview](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Overview)
     * [Architecture](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Architecture)
     * [Pre-Deployed Services](https://github.com/DCEngines/bigdatalab.io/wiki/Apache-Pre-Deployed-Services)
@@ -31,7 +31,7 @@
     * [Videos](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Videos)
     * [Containers & Ports Details](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Appendix-A)
     * [Hadoop Host Details](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Appendix-B)
-  * [Cloudera Hadoop Package](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package)
+  * [**Cloudera Hadoop Package**](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package)
     * [Overview](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Overview)
     * [Architecture](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Architecture)
     * [CM-ui](https://github.com/DCEngines/bigdatalab.io/wiki/Cloudera-Hadoop-CM-ui)
