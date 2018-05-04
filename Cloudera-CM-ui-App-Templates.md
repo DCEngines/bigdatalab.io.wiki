@@ -1,6 +1,6 @@
 # CM-UI App Templates
 
-This section provides Cloudera 5.14.x Installation option and Cloudera 5.14 Host template and bare-metal Ubuntu 16.04 template:
+This section provides Cloudera 5.14.x Installation option , Cloudera 5.14 Host template and bare-metal Ubuntu 16.04 template:
 
 ![Cloudera Cm-ui App Templates](https://github.com/DCEngines/BigDataLab/blob/master/bigDataLab_wiki_resource/images/BigDataLab_Cloudera_App_Templates.png)
 
