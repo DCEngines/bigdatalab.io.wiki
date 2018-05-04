@@ -11,6 +11,3 @@ Cloudera Manager is an end-to-end application for managing CDH clusters. Clouder
 
 To know about Cloudera Manager, please visit [Cloudera Manager 5.14.x](https://www.cloudera.com/documentation/enterprise/5-14-x/topics/cm_intro_primer.html)
 
-One can access the cloudera manager ui at `http://<cloudera-host-ip>:<cloudera-manager-port>`
-
-**Note:** - Hue UI is accessible at `http://<cloudera-host-ip>:<cloudera-Hue-port>`
