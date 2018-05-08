@@ -18,7 +18,7 @@ Apache Zeppelin is a web-based notebook which allows a user to handle data inges
   * host_ip:  It is the host IP where Zeppelin container is created.
   * mapped_port: It is the host port that is mapped to Zeppelin container’s 8080 port.
 
-* **Howto SSH:** 
+* **how to SSH:** 
   ```sh
   sh> ssh root@<host_ip> -p <mapped_port>
   ```
@@ -69,7 +69,7 @@ One can access Kafka-server’s bash by ssh-ing into the container.
   * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
   * Network: Name of the network.
 
-* Howto SSH:
+* how to SSH:
   ```sh
   sh> ssh root@<host_ip> -p <mapped_port>
   ```
@@ -89,7 +89,7 @@ One can access Cassandra’s bash by ssh-ing into the container.
   * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
   * Network: Name of the network.
 
-* Howto SSH: 
+* how to SSH: 
   ```sh
   sh> ssh root@<host_ip> -p <mapped_port>
   ```
@@ -117,7 +117,7 @@ One can access Hive’s bash by ssh-ing into the container.
   * host_ip: It is the host IP where Hive container is created.
   * mapped_port: It is the host port that is mapped to Hive container’s 10002.
     
-* Howto SSH: 
+* how to SSH: 
   ```sh  
   sh> ssh root@<host_ip> -p <mapped_port>
   ```
@@ -138,7 +138,7 @@ One can access Pig’s bash by ssh-ing into the container.
   * Port mapping:  User can specify a specific host port mapping for a specific container port, else the container port will be mapped to a random host port.
   * Network: Name of the network.
 
-* Howto SSH: 
+* how to SSH: 
   ```sh
   sh> ssh root@<host_ip> -p <mapped_port>
   ```
