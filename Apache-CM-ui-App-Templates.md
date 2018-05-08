@@ -26,8 +26,8 @@ Apache Zeppelin is a web-based notebook which allows a user to handle data inges
   * mapped_port: It is the host port that is mapped to Zeppelin container’s 22 port. 
 
 * **SSH Credentials:**
-  * userName: root
-  * Password: root@r123
+  * UserName: root
+  * Password: root@123
  
 ## Apache Spark (v2.1)
 Apache Spark is a fast and general engine for big data processing, with built-in modules for streaming, SQL, machine learning and graph processing. The Spark App templates consist of master app template and slave app template. So one can create n nodes Spark cluster using these app templates. A user should create the slave container(s) first and then pass the IP address(es) of these slave container(s) to master on creation. Every Spark worker container is allocated 8GB of RAM and 2 vCPUs.
@@ -56,7 +56,7 @@ Apache Spark is a fast and general engine for big data processing, with built-in
     * mapped_port: It is the host port that is mapped to Spark master container’s 22 port.
 
 * SSH Credentials:
-  * userName: root
+  * UserName: root
   * Password: root@123
 
 ## Apache Kafka (v0.10)
@@ -77,7 +77,7 @@ One can access Kafka-server’s bash by ssh-ing into the container.
   * mapped_port: It is the host port that is mapped to Kafka container’s 22 port.
 
 * SSH Credentials:
-  * userName: root
+  * UserName: root
   * Password: root@123
 
 ## Cassandra (v3.0)
@@ -97,7 +97,7 @@ One can access Cassandra’s bash by ssh-ing into the container.
   * mapped_port: It is the host port that is mapped to Cassandra container’s 22 port.
 
 * SSH Credentials:
-  * userName:root
+  * UserName:root
   * Password: root@123
 
 ## Apache Hive (v2.3.0)
@@ -125,7 +125,7 @@ One can access Hive’s bash by ssh-ing into the container.
   * mapped_port: It is the host port that is mapped to Hive container’s 22 port.
 
 * SSH Credentials:
-  * userName: root
+  * UserName: root
   * Password: root@123
  
 ## Apache Pig (v0.17)
@@ -146,7 +146,7 @@ One can access Pig’s bash by ssh-ing into the container.
   * mapped_port: It is the host port that is mapped to Pig container’s 22 port.
 
 * SSH Credentials:
-  * userName: root
+  * UserName: root
   * Password: root@123 
  
 ## Apache Streamsets (v2.6.0)
@@ -165,7 +165,7 @@ The StreamSets data collector is an enterprise-grade, open source, continuous bi
   * mapped_port: It is the host port that is mapped to Streamsets container’s 22 port.
 
 * SSH Credentials:
-  * userName: root
+  * UserName: root
   * Password: root@123
 
 ## Mysql (v5.7)
@@ -185,7 +185,7 @@ MySQL is a relational database management system (RDBMS) based on Structured Que
   * mapped_port: It is the host port that is mapped to Mysql container’s 22 port.
 
 * SSH Credentials:
-  * userName: root
+  * UserName: root
   * Password: root@123
  
 ## Apache Hadoop (v2.7.4)
@@ -254,7 +254,7 @@ The One-Click Machine Learning app template supports all the popular machine lea
   * mapped_port: It is the host port that is mapped to One-Click Machine Learning container’s 22 port.
 
 * SSH Credentials:
-  * userName: root
+  * UserName: root
   * Password: root@123
 
 
@@ -274,5 +274,5 @@ Ubuntu is an open source operating system for computers. It is a Linux distribut
   * mapped_port: It is the host port that is mapped to Ubuntu container’s 22 port.
 
 * SSH Credentials:
-  * userName: root
+  * UserName: root
   * Password: root@123
