@@ -110,3 +110,5 @@ sh> ssh root@<services_host_ip> -p 7791
 * **Credentials​**:
   * userName: root
   * Password: root@123
+* **Mysql Credentials**:
+  * Mysql **root** Password: root@123
