@@ -24,3 +24,10 @@
 * [Videos](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Videos)
 * [Containers & Ports Details](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Appendix-A)
 * [Cloudera Services List](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Appendix-B)
+
+## /etc/hosts Configuration
+Before start using BigDataLab Cloudera cluster, user need to add below lines at it's /etc/hosts file:
+
+```sh
+<cloduera-host-IP>      cm.bigdatalaboverlay sn1.bigdatalaboverlay sn2.bigdatalaboverlay sn3.bigdatalaboverlay
+```
