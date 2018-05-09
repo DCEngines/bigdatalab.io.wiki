@@ -34,3 +34,5 @@ If the user adds new Cloudera 5.14.x secondary host through CM-ui , then the use
 ```sh
 <host ip where container is running>    <container host name>
 ```
+
+**Note:** Due to resource constraints , it is recommended to start only required services in a BigdataLab cloudera cluster
