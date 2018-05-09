@@ -26,8 +26,11 @@
 * [Cloudera Services List](https://github.com/DCEngines/BigDataLab.io/wiki/Cloudera-Hadoop-Package-Appendix-B)
 
 ## /etc/hosts Configuration
-Before start using BigDataLab Cloudera cluster, user need to add below lines at it's /etc/hosts file:
-
+User's host should have entries in **/etc/hosts** file to work Cloudera's web UI properly :
 ```sh
-<cloduera-host-IP>      cm.bigdatalaboverlay sn1.bigdatalaboverlay sn2.bigdatalaboverlay sn3.bigdatalaboverlay
+<Clouderahost-IP>    sn1.bigdatalaboverlay sn2.bigdatalaboverlay sn3.bigdatalaboverlay
+ ```
+If the user adds new Cloudera 5.14.x secondary host through CM-ui , then the user has to make the entry in /etc/hosts file for this newly added secondary host container, the format is as below:
+```sh
+<host ip where container is running>    <container host name>
 ```
