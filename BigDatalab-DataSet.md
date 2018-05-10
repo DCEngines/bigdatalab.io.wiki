@@ -1,5 +1,5 @@
 # BigDataLab Datasets
-15GB datasets are being provided to work upon. Location of these datasets are:
+15GB datasets are provided to work upon. Location of these datasets are:
 * **Apache Hadoop Package**
 
   It is located at hdfs `/dataset`.
