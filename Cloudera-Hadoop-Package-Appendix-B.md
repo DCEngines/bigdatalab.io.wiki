@@ -1,6 +1,19 @@
 # Appendix B
 
-## B.1 Following table has been taken from [Cloudera’s official documentation](https://www.cloudera.com/documentation/enterprise/release-notes/topics/cdh_vd_cdh_package_tarball_514.html#packaging_5142)
+## B.1 Following table shows pre-deployed services & its version:
+
+| Service | Package Version |
+| --- | --- |
+| HBase | hbase-1.2.0+cdh5.14.2+456 |
+| Apache Hadoop | hadoop-2.6.0+cdh5.14.2+2748 |
+| Apache Hive | hive-1.1.0+cdh5.14.2+1344 |
+| Hue | hue-3.9.0+cdh5.14.2+7875 |
+| Apache Oozie | oozie-4.1.0+cdh5.14.2+484 |
+| Apache Spark | spark-1.6.0+cdh5.14.2+543 |
+| Apache Zookeeper | zookeeper-3.4.5+cdh5.14.2+142 |
+
+
+## B.2 Following table has been taken from [Cloudera’s official documentation](https://www.cloudera.com/documentation/enterprise/release-notes/topics/cdh_vd_cdh_package_tarball_514.html#packaging_5142)
 
 
 | Service | Package Version |
