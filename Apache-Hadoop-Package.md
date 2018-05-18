@@ -25,3 +25,15 @@
 * [Videos](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Videos)
 * [Containers & Ports Details](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Appendix-A)
 * [Hadoop Host Details](https://github.com/DCEngines/BigDataLab.io/wiki/Apache-Hadoop-Package-Appendix-B)
+
+
+
+## /etc/hosts Configuration
+User's host should have entries in **/etc/hosts** file to work Apache web UI properly :
+```sh
+<Endpoint_IP>  bigdatalaboverlay-mysql  bigdatalaboverlay-pig   bigdatalaboverlay-hive  bigdatalaboverlay-kafka-server bigdatalaboverlay-zeppelin  bigdatalaboverlay-cassandra   bigdatalaboverlay-spark-master bigdatalaboverlay-spark-slave2  bigdatalaboverlay-spark-slave1 
+ ```
+If the user adds new container through CM-ui , then the user has to make the entry in /etc/hosts file for this newly added container, the format is as below:
+```sh
+<host_ip_where_container_is_running>    <container_host_name>
+```
