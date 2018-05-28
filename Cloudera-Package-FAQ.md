@@ -69,3 +69,15 @@ sh> ssh root@<services_host_ip> -p 15000
     
 ### Q) Why it takes some time to access the services after every resume of the package?
 For every resume, it tries to start all containers and runs all services inside containers. So it takes some time (5 or 7 min) to resume services.
+
+### Q) How to resolve frequent disconnectivity of VPN?
+There can various reason for disconnectivity of VPN. Some of them are:
+1. If you are getting below message in the Openvpn logs
+ 
+   `"openvpn [SV4ServerCert] Inactivity timeout (--ping-restart), restarting"`
+   
+   That means network bandwidth is low so it is getting disconnected after the inactive timeout. For this issue,    increase the Keepalive parameters in the Openvpn client file(.ovpn file). Add below line in the Openvpn client file  
+
+   > keepalive 60 600
+
+2. Running two Openvpn clients on the same machine. make sure the that you been connected with only one VPN.
