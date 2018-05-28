@@ -76,6 +76,17 @@ Following are the support resources: -
 * Sample Applications 
 * Videos
 
+### Q) How to resolve frequent disconnectivity of VPN?
+There can various reason for disconnectivity of VPN. Some of them are:
+1. If you are getting below message in the Openvpn logs
+ 
+   `"openvpn [SV4ServerCert] Inactivity timeout (--ping-restart), restarting"`
+   
+   That means network bandwidth is low so it is getting disconnected after the inactive timeout. For this issue,    increase the Keepalive parameters in the Openvpn client file(.ovpn file). Add below line in the Openvpn client file  
+
+   > keepalive 60 600
+
+2. Running two Openvpn clients on the same machine. make sure the that you been connected with only one VPN.
 
 ## Technical FAQ
 
