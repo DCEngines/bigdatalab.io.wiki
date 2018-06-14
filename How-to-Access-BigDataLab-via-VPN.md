@@ -22,7 +22,7 @@ To connect to VPN on Linux client computer, please follow these steps:
 
 * **Run the OpenVPN client**:
 
-  Usually, the easiest way to install an OpenVPN client is to use the --config argument to specify the location of the client config file.
+  Usually, the easiest way to install an OpenVPN client is go to folder where client file is and use the --config argument to specify the client config file.
   > openvpn --config <client-config-file>.ovpn
 
   It will prompt for VPN user Credential. After inputting the credential, one is now connected to remote VPN server.
